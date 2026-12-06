@@ -4,7 +4,7 @@ go 1.27.0
 
 require (
 	cuelang.org/go v0.18.0
-	filippo.io/age v1.3.2
+	filippo.io/age v1.4.0
 	github.com/getsops/sops/v3 v3.13.3
 	sigs.k8s.io/kustomize/kyaml v0.21.3
 	sigs.k8s.io/yaml v1.6.0
